@@ -14,7 +14,7 @@ You play as Nera. A familiar voice on your phone whispers, *“Don’t turn arou
 
 A free, story-driven RPG in Polish. **Planned for 2027.**
 
-[Watch the trailer](https://youtu.be/8iDCMB5Kpt8) &nbsp; · &nbsp; [Explore the game](https://ctshq.github.io/rainpunk.html)
+[Watch the trailer](https://youtu.be/8iDCMB5Kpt8) &nbsp; · &nbsp; [Explore the game](https://ctshq.github.io/rainpunk.html) &nbsp; · &nbsp; [Press kit · PL / EN (ZIP)](https://ctshq.github.io/CTS-Press-Kit.zip)
 
 ## Studio collection
 
@@ -24,10 +24,10 @@ A free, story-driven RPG in Polish. **Planned for 2027.**
 | [AFTERLIFE](https://ctshq.github.io/#afterlife) | If your consciousness transfers, who wakes up? | Concept development |
 | [NEXUS](https://ctshq.github.io/#nexus) | What should an AI remember about you? | Architecture planning |
 | [PARALLEL](https://ctshq.github.io/#parallel) | What if you could meet the person you almost became? | Early concept |
-| [SOMNIA](https://ctshq.github.io/#somnia) | Can you revisit a place you only dreamed of? | Early concept |
-| [FRAGMENTS](https://ctshq.github.io/#fragments) | How does a story change when you choose the order? | Early concept |
-| [HUMAN](https://ctshq.github.io/#human) | Who are we when we think nobody is watching? | Early concept |
-| [MEMENTO](https://ctshq.github.io/#memento) | Which memories would you choose to keep? | Early concept |
+| [SOMNIA](https://ctshq.github.io/#somnia) | Where do you go when you need the world to go quiet? | Early concept |
+| [FRAGMENTS](https://ctshq.github.io/#fragments) | What would you ask someone who knows your tomorrow? | Early concept |
+| [HUMAN](https://ctshq.github.io/#human) | What if you had to live on the other side of your decision? | Early concept |
+| [MEMENTO](https://ctshq.github.io/#memento) | What would you send to your future self? | Early concept |
 
 ## Od autora
 
